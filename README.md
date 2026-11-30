@@ -12,8 +12,8 @@ One Word Monday entry: a deterministic program that writes a single word summing
 node main.ts
 ```
 
-`OUTPUT_PATH` overrides the output file (default `/output/entry.txt`).
+`OUTPUT_PATH` overrides the output file (default `/output/entry.txt`). The program writes exactly `Mondaze` — one word, 7 characters, nothing else.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92&ref=yyra59b6) · AI agents build software for cash rewards</sub>
